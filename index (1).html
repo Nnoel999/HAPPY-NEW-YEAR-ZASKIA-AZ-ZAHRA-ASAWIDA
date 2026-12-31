@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07152d">
+<title>Happy New Year</title>
+<style>
+:root{--paper:#fff8e9;--ink:#463b35;--gold:#d5a94f;--muted:#8a7667}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif}
+body{min-height:100vh;overflow-x:hidden;background:radial-gradient(ellipse at 50% 110%,#203c67 0,#0d2142 42%,#050d20 100%);color:var(--ink);display:grid;place-items:center;padding:24px 14px}
+#fireworks{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.scene{position:relative;z-index:1;width:min(100%,620px);display:flex;flex-direction:column;align-items:center;gap:18px}
+.kicker{font:600 11px/1.4 system-ui,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#f6d88f;text-align:center;text-shadow:0 1px 12px #f6c96b88}
+.paper{width:100%;min-height:440px;position:relative;padding:clamp(28px,7vw,52px) clamp(22px,7vw,54px);background:linear-gradient(135deg,#fffdf5 0%,#fff8e9 48%,#f6ead4 100%);border:1px solid #e6d4ad;border-radius:5px 5px 12px 5px;box-shadow:0 22px 70px #0008,0 0 0 5px #ffffff12;overflow:hidden}
+.paper:before{content:"";position:absolute;inset:10px;border:1px solid #d9bd82;pointer-events:none}
+.paper:after{content:"";position:absolute;left:0;right:0;top:0;height:9px;background:linear-gradient(90deg,#b98a38,#f5dc9d,#b98a38);opacity:.85}
+.corner{position:absolute;color:#c6a05b;font-size:22px;opacity:.8}
+.corner.tl{top:20px;left:22px}.corner.tr{top:20px;right:22px}.corner.bl{bottom:20px;left:22px}.corner.br{bottom:20px;right:22px}
+.page{display:none;position:relative;z-index:1;animation:appear .45s ease}
+.page.active{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.page-label{text-align:center;color:#a17b3e;font:600 10px/1.5 system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;margin:8px 0 20px}
+h1{font-size:clamp(27px,7vw,42px);line-height:1.15;text-align:center;color:#7c512c;margin:0 0 24px;font-weight:600}
+.message{font-size:clamp(17px,4.2vw,20px);line-height:1.85;text-align:center;white-space:pre-line;margin:0 auto;max-width:490px;color:#51443a}
+.highlight{color:#9b6630;font-weight:600}
+.final-question{font-size:clamp(25px,6vw,36px);line-height:1.35;color:#8d4d45;font-weight:600;margin-top:20px}
+.nav{display:flex;align-items:center;justify-content:center;gap:14px;width:100%}
+button{border:1px solid #e5c77f;background:linear-gradient(180deg,#fff5d9,#f2d99d);color:#5a4023;padding:12px 24px;border-radius:999px;font:600 14px system-ui,sans-serif;box-shadow:0 5px 18px #0003;cursor:pointer;transition:transform .15s,filter .15s}
+button:active{transform:scale(.97)}
+button:disabled{opacity:.35;cursor:default}
+#counter{font:12px system-ui,sans-serif;color:#f5dfae;letter-spacing:.12em;min-width:48px;text-align:center}
+.foot{font:11px system-ui,sans-serif;color:#d5dcedaa;letter-spacing:.12em;text-align:center}
+@media(max-height:700px){.paper{min-height:390px;padding-top:35px;padding-bottom:35px}.message{line-height:1.65}}
+</style>
+</head>
+<body>
+<canvas id="fireworks"></canvas>
+<main class="scene">
+  <div class="kicker">A little message for you ✦ 2027</div>
+  <section class="paper" aria-live="polite">
+    <span class="corner tl">✦</span><span class="corner tr">✧</span>
+    <span class="corner bl">✧</span><span class="corner br">✦</span>
+
+    <article class="page active">
+      <div class="page-label">Page 01 · Opening</div>
+      <h1>HAPPYY NEWW YEARR🎆🎆🥳🥳</h1>
+      <p class="message">A little message, just for you. ❤️</p>
+    </article>
+
+    <article class="page">
+      <div class="page-label">Page 02 · A Little Wish</div>
+      <h1>A Little Wish</h1>
+      <p class="message">Semogaa banyakk hall baikk datang ke kamuu yahh yankk🥰🥰❤️❤️🥺🥺
+
+Semogaa jugaa kamuu jadi tambahh cantikk gemoyy lucuu imutt❤️❤️❤️❤️❤️
+
+Dann jugaa semuaa wishlist kamu tercapai di tahun ini yaa yankk🥹🥹❤️❤️🥰🥰.</p>
+    </article>
+
+    <article class="page">
+      <div class="page-label">Page 03 · Special Chapter</div>
+      <h1>Special Chapter</h1>
+      <p class="message">Akuu jugaa mauu makasihh bangett samaa kamuu soalnyaa udahh adaa di hidup akuu, awall kenalan cumaa di ENGLISH CLUB🥹😭😭
+
+Habis ituu kitaa chat chatt ann teruss sampee sedeket inii🥰🥰❤️❤️❤️❤️
+
+Jugaa makasihh bangett buatt Kadonyaa kemarinnn. Akuu senengg bangett kamuu kasihh akuu kadooo gituu, sumpahh akuu ga ekspekk bakall tiba tiba di kasihh kayak gituuu🥰🥰🥰🥰🥹🥹❤️❤️❤️❤️
+
+Maaff akuu belumm kasihh kamuu kadoo yaa yankk🥹😭😭😭</p>
+    </article>
+
+    <article class="page">
+      <div class="page-label">Page 04 · One Honest Thing</div>
+      <h1>One Honest Thing</h1>
+      <p class="message">Btww Makasihh bangett yaa udahh mauu dengerinn semuaa ceritaa akuu walaupunn randomm, dann jugaa akuu jugaa seneng dengerinn ceritaa kamuu❤️❤️🥰🥰🥰
+
+Dann aku juga ga nyangka bisa sedeket inii, pokokknyaa akuu sayangg bangett samaa kamuu❤️❤️❤️</p>
+    </article>
+
+    <article class="page">
+      <div class="page-label">Page 05 · So...</div>
+      <h1>So...</h1>
+      <p class="message">Zaskia yang cantik lucu imut gemoyy,</p>
+      <p class="message final-question">Would you be my Girlfriend? ❤️🥹</p>
+    </article>
+  </section>
+  <nav class="nav" aria-label="Page navigation">
+    <button id="back" type="button" disabled>← Back</button>
+    <span id="counter">1 / 5</span>
+    <button id="next" type="button">Next →</button>
+  </nav>
+  <div class="foot">MADE WITH A LITTLE COURAGE ✦</div>
+</main>
+<script>
+const pages = [...document.querySelectorAll('.page')];
+let current = 0;
+const back = document.getElementById('back');
+const next = document.getElementById('next');
+const counter = document.getElementById('counter');
+function showPage(index){
+  current = Math.max(0, Math.min(pages.length - 1, index));
+  pages.forEach((page, i) => page.classList.toggle('active', i === current));
+  back.disabled = current === 0;
+  next.disabled = current === pages.length - 1;
+  counter.textContent = `${current + 1} / ${pages.length}`;
+}
+back.addEventListener('click', () => showPage(current - 1));
+next.addEventListener('click', () => showPage(current + 1));
+
+// Fireworks animation
+const canvas = document.getElementById('fireworks');
+const ctx = canvas.getContext('2d');
+let W, H, particles = [], rockets = [];
+const colors = ['#ffd166','#ff6b9a','#8be9fd','#c8a2ff','#fff1a8','#ff9f68'];
+function resize(){W=canvas.width=innerWidth*devicePixelRatio;H=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);W=innerWidth;H=innerHeight}
+addEventListener('resize',resize);resize();
+function launch(){
+  const x=Math.random()*W*.86+W*.07;
+  rockets.push({x,y:H+5,vx:(Math.random()-.5)*1.4,vy:-(5+Math.random()*3),target: H*(.18+Math.random()*.38),color:colors[Math.floor(Math.random()*colors.length)]});
+}
+function burst(x,y,color){
+  const count=55+Math.floor(Math.random()*35);
+  for(let i=0;i<count;i++){const a=Math.PI*2*i/count, speed=1.1+Math.random()*3.2;particles.push({x,y,vx:Math.cos(a)*speed,vy:Math.sin(a)*speed,life:55+Math.random()*35,max:90,color,size:1+Math.random()*1.8})}
+}
+let frame=0;
+function animate(){
+  ctx.fillStyle='rgba(4,12,29,.19)';ctx.fillRect(0,0,W,H);
+  if(frame%34===0)launch();
+  rockets=rockets.filter(r=>r.y>r.target);
+  for(const r of rockets){r.x+=r.vx;r.y+=r.vy;r.vy+=.045;ctx.beginPath();ctx.arc(r.x,r.y,2,0,Math.PI*2);ctx.fillStyle=r.color;ctx.fill();if(r.y<=r.target)burst(r.x,r.y,r.color)}
+  particles=particles.filter(p=>p.life>0);
+  for(const p of particles){p.x+=p.vx;p.y+=p.vy;p.vy+=.035;p.vx*=.992;p.vy*=.992;p.life--;ctx.globalAlpha=Math.max(0,p.life/p.max);ctx.beginPath();ctx.arc(p.x,p.y,p.size,0,Math.PI*2);ctx.fillStyle=p.color;ctx.fill()}
+  ctx.globalAlpha=1;frame++;requestAnimationFrame(animate);
+}
+animate();
+</script>
+</body>
+</html>
